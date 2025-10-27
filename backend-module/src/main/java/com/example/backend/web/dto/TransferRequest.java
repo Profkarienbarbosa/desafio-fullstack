@@ -1,0 +1,1 @@
+package com.example.backend.web.dto;import java.math.BigDecimal;public record TransferRequest(Long fromId,Long toId,BigDecimal amount){}
